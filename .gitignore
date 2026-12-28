@@ -21,3 +21,6 @@ logs/
 .DS_Store
 Thumbs.db
 *.tmp
+
+# External datasets
+Dataset/
